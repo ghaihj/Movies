@@ -1,0 +1,21 @@
+meta {
+  name: Delete Rates Series
+  type: http
+  seq: 8
+}
+
+delete {
+  url: {{BASE_URL}}/series/1/1/delete_rates
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{AUTH}}
+}
+
+body:multipart-form {
+  comment: sex
+  rate: 4.4
+  _method: patch
+}

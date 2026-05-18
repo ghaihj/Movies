@@ -1,0 +1,20 @@
+meta {
+  name: New Tag
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{BASE_URL}}/tags
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{AUTH}}
+}
+
+body:multipart-form {
+  name: Romanticqqq
+  age: +18
+}

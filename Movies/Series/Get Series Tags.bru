@@ -1,0 +1,17 @@
+meta {
+  name: Get Series Tags
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{BASE_URL}}/series/1/tags
+  body: none
+  auth: none
+}
+
+body:json {
+  {
+      "tags_id":[2,1]
+  }
+}

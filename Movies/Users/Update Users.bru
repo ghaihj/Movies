@@ -1,0 +1,20 @@
+meta {
+  name: Update Users
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{BASE_URL}}/users/1
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{AUTH}}
+}
+
+body:multipart-form {
+  role: admin
+  _method: patch
+}

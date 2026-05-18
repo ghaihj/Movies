@@ -1,0 +1,21 @@
+meta {
+  name: Update Tag
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{BASE_URL}}/tags/1
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{AUTH}}
+}
+
+body:multipart-form {
+  name: Romantic
+  age: +18
+  _method: patch
+}

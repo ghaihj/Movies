@@ -1,0 +1,20 @@
+meta {
+  name: Get Rates for Series
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{BASE_URL}}/series/1/rates
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{AUTH}}
+}
+
+body:multipart-form {
+  comment: nice
+  rate: 4.4
+}

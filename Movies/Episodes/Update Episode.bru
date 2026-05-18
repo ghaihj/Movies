@@ -1,0 +1,21 @@
+meta {
+  name: Update Episode
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{BASE_URL}}/episodes/1/1
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{AUTH}}
+}
+
+body:multipart-form {
+  episode_number: 12
+  video: @file(C:\Users\dell\Videos\Captures\3 - Trim.mp4)
+  _method: patch
+}

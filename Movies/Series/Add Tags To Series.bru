@@ -1,0 +1,21 @@
+meta {
+  name: Add Tags To Series
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{BASE_URL}}/series/1/add_tags
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{AUTH}}
+}
+
+body:json {
+  {
+      "tags_id":[2,1]
+  }
+}

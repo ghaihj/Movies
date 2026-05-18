@@ -1,0 +1,21 @@
+meta {
+  name: Update Rates Series
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{BASE_URL}}/series/1/1/update_rates
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{AUTH}}
+}
+
+body:multipart-form {
+  comment: sex
+  rate: 4.4
+  _method: patch
+}

@@ -1,0 +1,17 @@
+meta {
+  name: Signup
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{BASE_URL}}/register
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  name: ghaith
+  email: 82@gmail.com
+  password: 1234567
+}

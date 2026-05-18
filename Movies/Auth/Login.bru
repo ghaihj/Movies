@@ -1,0 +1,16 @@
+meta {
+  name: Login
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{BASE_URL}}/login
+  body: multipartForm
+  auth: bearer
+}
+
+body:multipart-form {
+  email: 82@gmail.com
+  password: 1234567
+}

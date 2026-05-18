@@ -1,0 +1,21 @@
+meta {
+  name: Delete Tags From Series
+  type: http
+  seq: 8
+}
+
+delete {
+  url: {{BASE_URL}}/series/1/delete_tags
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{AUTH}}
+}
+
+body:json {
+  {
+      "tags_id":[2]
+  }
+}

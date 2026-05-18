@@ -1,0 +1,26 @@
+meta {
+  name: Update Movie
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{BASE_URL}}/movies/1
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{AUTH}}
+}
+
+body:multipart-form {
+  name: gggggggggg
+  actors: ghdjg, , sdjklajsdla
+  poster: @file(C:\Users\dell\Pictures\Saved Pictures\photo_2025-03-26_01-33-19.jpg)
+  story: nice Movie
+  trailer: http:com.ghaith
+  date_production: 2022/2/2
+  _method: patch
+  video: @file(C:\Users\dell\Videos\Captures\3 - Trim.mp4)
+}

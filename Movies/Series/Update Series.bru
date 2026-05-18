@@ -1,0 +1,27 @@
+meta {
+  name: Update Series
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{BASE_URL}}/series/1
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{AUTH}}
+}
+
+body:multipart-form {
+  name: Ghaith
+  actors: ghdjg, , sdjklajsdla
+  poster: @file(C:\Users\dell\Pictures\Saved Pictures\photo_2025-03-26_01-33-19.jpg)
+  story: nice Movie
+  trailer: http:com.ghaith
+  date_production: 2022/2/2
+  season_number: 2
+  video: @file(C:\Users\dell\Videos\Captures\3 - Trim.mp4)
+  _method: patch
+}
